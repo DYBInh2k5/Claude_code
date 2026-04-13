@@ -1,0 +1,26 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-d5e7b5e67703da58be97dd1fc6a74f99b2f179c55a9e74d8",
+    "ANTHROPIC_BASE_URL": "https://ezaiapi.com",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5.3-codex",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-6",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-4-6",
+    "API_TIMEOUT_MS": "200000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "permissions": {
+    "allow": [
+      "/"
+    ],
+    "deny": []
+  },
+  "model": "opus[1m]",
+  "language": "Vietnamese",
+  "autoUpdatesChannel": "stable",
+  "minimumVersion": "2.1.22",
+  "skipDangerousModePermissionPrompt": true,
+  "hasCompletedOnboarding": true,
+  "hasTrustDialogAccepted": true,
+  "preferredTheme": "dark",
+  "effortLevel": "max"
+}
